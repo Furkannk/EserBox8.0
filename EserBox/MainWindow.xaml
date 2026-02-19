@@ -1,0 +1,96 @@
+﻿<Window x:Class="EserBox.MainWindow"
+         xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:EserBox"
+        xmlns:viewModel="clr-namespace:EserBox.MVVM.ViewModel"
+        mc:Ignorable="d"
+        Title="Eser Kutusu" Height="600" Width="920"
+        WindowStyle="SingleBorderWindow"
+        WindowStartupLocation="CenterScreen"
+        ResizeMode="CanResize"
+        AllowsTransparency="False"
+        Background="#272537"
+        MouseLeftButtonDown="Window_MouseLeftButtonDown">
+
+    
+        
+    
+    <Window.DataContext>
+        <viewModel:MainViewModel/>
+    </Window.DataContext>
+
+
+
+    <Viewbox Stretch="Fill">
+        <Border Background="#272537" 
+            CornerRadius="10">
+            <Grid Width="1280" Height="720" >
+                <Grid.ColumnDefinitions>
+                    <ColumnDefinition Width="200"/>
+                    <ColumnDefinition/>
+                </Grid.ColumnDefinitions>
+
+                <Grid.RowDefinitions>
+                    <RowDefinition Height="90"/>
+                    <RowDefinition/>
+                </Grid.RowDefinitions>
+
+
+                <TextBlock Text="Eser Kutusu"
+                       VerticalAlignment="Center"
+                       HorizontalAlignment="Left"
+                       Foreground="White"
+                       FontSize="22"
+                       Margin="20,0,0,0"
+                       FontFamily="/Fonts/#Poppins"/>
+
+
+                <StackPanel Grid.Row="1">
+
+                    <RadioButton Content="Anasayfa"
+                             Height="50"
+                             Foreground="White"
+                             FontSize="14"
+                             Style="{StaticResource MenuButtonTheme}"
+                             IsChecked="True"
+                             Command="{Binding HomeViewCommand}"/>
+                    <RadioButton Content="Keşfet"
+                             Height="50"
+                             Foreground="White"
+                             FontSize="14"
+                             Style="{StaticResource MenuButtonTheme}"
+                             Command="{Binding DiscoveryViewCommand}"/>
+                    <RadioButton Content="Hesap"
+                             Height="50"
+                             Foreground="White"
+                             FontSize="14"
+                             Style="{StaticResource MenuButtonTheme}"/>
+                    <RadioButton Content="Çıkış"
+                             Height="50"
+                             Foreground="White"
+                             FontSize="14"
+                             Command="{Binding ExitCommand}"
+                             Style="{StaticResource MenuButtonTheme}"/>
+
+                </StackPanel>
+
+                <TextBox Width="500" 
+                     Height="40"
+                     VerticalContentAlignment="Center"
+                     HorizontalAlignment="Left"
+                     Margin="5"
+                     Grid.Column="1"
+                     Style="{StaticResource ModernTextbox}"/>
+
+                <ContentControl Grid.Row="1"
+                            Grid.Column="1"
+                            Margin="10"
+                            Content="{Binding CurrentView}"/>
+
+            </Grid>
+        </Border>
+    </Viewbox>
+
+</Window>

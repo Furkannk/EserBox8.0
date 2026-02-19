@@ -1,0 +1,112 @@
+C:\Users\PCUser\source\repos\EserBox\EserBox\bin\Debug\net8.0-windows\EserBox.exe
+C:\Users\PCUser\source\repos\EserBox\EserBox\bin\Debug\net8.0-windows\EserBox.deps.json
+C:\Users\PCUser\source\repos\EserBox\EserBox\bin\Debug\net8.0-windows\EserBox.runtimeconfig.json
+C:\Users\PCUser\source\repos\EserBox\EserBox\bin\Debug\net8.0-windows\EserBox.dll
+C:\Users\PCUser\source\repos\EserBox\EserBox\bin\Debug\net8.0-windows\EserBox.pdb
+C:\Users\PCUser\source\repos\EserBox\EserBox\obj\Debug\net8.0-windows\Theme\MenuButtonTheme.baml
+C:\Users\PCUser\source\repos\EserBox\EserBox\obj\Debug\net8.0-windows\Theme\TextBoxTheme.baml
+C:\Users\PCUser\source\repos\EserBox\EserBox\obj\Debug\net8.0-windows\MainWindow.g.cs
+C:\Users\PCUser\source\repos\EserBox\EserBox\obj\Debug\net8.0-windows\MVVM\View\DiscoveryView.g.cs
+C:\Users\PCUser\source\repos\EserBox\EserBox\obj\Debug\net8.0-windows\MVVM\View\HomeView.g.cs
+C:\Users\PCUser\source\repos\EserBox\EserBox\obj\Debug\net8.0-windows\App.g.cs
+C:\Users\PCUser\source\repos\EserBox\EserBox\obj\Debug\net8.0-windows\GeneratedInternalTypeHelper.g.cs
+C:\Users\PCUser\source\repos\EserBox\EserBox\obj\Debug\net8.0-windows\EserBox_MarkupCompile.cache
+C:\Users\PCUser\source\repos\EserBox\EserBox\obj\Debug\net8.0-windows\EserBox_MarkupCompile.lref
+C:\Users\PCUser\source\repos\EserBox\EserBox\obj\Debug\net8.0-windows\App.baml
+C:\Users\PCUser\source\repos\EserBox\EserBox\obj\Debug\net8.0-windows\MainWindow.baml
+C:\Users\PCUser\source\repos\EserBox\EserBox\obj\Debug\net8.0-windows\MVVM\View\DiscoveryView.baml
+C:\Users\PCUser\source\repos\EserBox\EserBox\obj\Debug\net8.0-windows\MVVM\View\HomeView.baml
+C:\Users\PCUser\source\repos\EserBox\EserBox\obj\Debug\net8.0-windows\EserBox.g.resources
+C:\Users\PCUser\source\repos\EserBox\EserBox\obj\Debug\net8.0-windows\EserBox.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\PCUser\source\repos\EserBox\EserBox\obj\Debug\net8.0-windows\EserBox.AssemblyInfoInputs.cache
+C:\Users\PCUser\source\repos\EserBox\EserBox\obj\Debug\net8.0-windows\EserBox.AssemblyInfo.cs
+C:\Users\PCUser\source\repos\EserBox\EserBox\obj\Debug\net8.0-windows\EserBox.csproj.CoreCompileInputs.cache
+C:\Users\PCUser\source\repos\EserBox\EserBox\obj\Debug\net8.0-windows\EserBox.dll
+C:\Users\PCUser\source\repos\EserBox\EserBox\obj\Debug\net8.0-windows\refint\EserBox.dll
+C:\Users\PCUser\source\repos\EserBox\EserBox\obj\Debug\net8.0-windows\EserBox.pdb
+C:\Users\PCUser\source\repos\EserBox\EserBox\obj\Debug\net8.0-windows\EserBox.genruntimeconfig.cache
+C:\Users\PCUser\source\repos\EserBox\EserBox\obj\Debug\net8.0-windows\ref\EserBox.dll
+D:\NTP\EserBox8.0\EserBox\bin\Debug\net8.0-windows\EserBox.exe
+D:\NTP\EserBox8.0\EserBox\bin\Debug\net8.0-windows\EserBox.deps.json
+D:\NTP\EserBox8.0\EserBox\bin\Debug\net8.0-windows\EserBox.runtimeconfig.json
+D:\NTP\EserBox8.0\EserBox\bin\Debug\net8.0-windows\EserBox.dll
+D:\NTP\EserBox8.0\EserBox\bin\Debug\net8.0-windows\EserBox.pdb
+D:\NTP\EserBox8.0\EserBox\obj\Debug\net8.0-windows\Theme\MenuButtonTheme.baml
+D:\NTP\EserBox8.0\EserBox\obj\Debug\net8.0-windows\Theme\TextBoxTheme.baml
+D:\NTP\EserBox8.0\EserBox\obj\Debug\net8.0-windows\MainWindow.g.cs
+D:\NTP\EserBox8.0\EserBox\obj\Debug\net8.0-windows\MVVM\View\DiscoveryView.g.cs
+D:\NTP\EserBox8.0\EserBox\obj\Debug\net8.0-windows\MVVM\View\HomeView.g.cs
+D:\NTP\EserBox8.0\EserBox\obj\Debug\net8.0-windows\App.g.cs
+D:\NTP\EserBox8.0\EserBox\obj\Debug\net8.0-windows\GeneratedInternalTypeHelper.g.cs
+D:\NTP\EserBox8.0\EserBox\obj\Debug\net8.0-windows\EserBox_MarkupCompile.cache
+D:\NTP\EserBox8.0\EserBox\obj\Debug\net8.0-windows\EserBox_MarkupCompile.lref
+D:\NTP\EserBox8.0\EserBox\obj\Debug\net8.0-windows\App.baml
+D:\NTP\EserBox8.0\EserBox\obj\Debug\net8.0-windows\MainWindow.baml
+D:\NTP\EserBox8.0\EserBox\obj\Debug\net8.0-windows\MVVM\View\DiscoveryView.baml
+D:\NTP\EserBox8.0\EserBox\obj\Debug\net8.0-windows\MVVM\View\HomeView.baml
+D:\NTP\EserBox8.0\EserBox\obj\Debug\net8.0-windows\EserBox.g.resources
+D:\NTP\EserBox8.0\EserBox\obj\Debug\net8.0-windows\EserBox.GeneratedMSBuildEditorConfig.editorconfig
+D:\NTP\EserBox8.0\EserBox\obj\Debug\net8.0-windows\EserBox.AssemblyInfoInputs.cache
+D:\NTP\EserBox8.0\EserBox\obj\Debug\net8.0-windows\EserBox.AssemblyInfo.cs
+D:\NTP\EserBox8.0\EserBox\obj\Debug\net8.0-windows\EserBox.csproj.CoreCompileInputs.cache
+D:\NTP\EserBox8.0\EserBox\obj\Debug\net8.0-windows\EserBox.dll
+D:\NTP\EserBox8.0\EserBox\obj\Debug\net8.0-windows\refint\EserBox.dll
+D:\NTP\EserBox8.0\EserBox\obj\Debug\net8.0-windows\EserBox.pdb
+D:\NTP\EserBox8.0\EserBox\obj\Debug\net8.0-windows\EserBox.genruntimeconfig.cache
+D:\NTP\EserBox8.0\EserBox\obj\Debug\net8.0-windows\ref\EserBox.dll
+E:\NTP\EserBox8.0\EserBox\bin\Debug\net8.0-windows\EserBox.exe
+E:\NTP\EserBox8.0\EserBox\bin\Debug\net8.0-windows\EserBox.deps.json
+E:\NTP\EserBox8.0\EserBox\bin\Debug\net8.0-windows\EserBox.runtimeconfig.json
+E:\NTP\EserBox8.0\EserBox\bin\Debug\net8.0-windows\EserBox.dll
+E:\NTP\EserBox8.0\EserBox\bin\Debug\net8.0-windows\EserBox.pdb
+E:\NTP\EserBox8.0\EserBox\obj\Debug\net8.0-windows\Theme\MenuButtonTheme.baml
+E:\NTP\EserBox8.0\EserBox\obj\Debug\net8.0-windows\Theme\TextBoxTheme.baml
+E:\NTP\EserBox8.0\EserBox\obj\Debug\net8.0-windows\MainWindow.g.cs
+E:\NTP\EserBox8.0\EserBox\obj\Debug\net8.0-windows\MVVM\View\DiscoveryView.g.cs
+E:\NTP\EserBox8.0\EserBox\obj\Debug\net8.0-windows\MVVM\View\HomeView.g.cs
+E:\NTP\EserBox8.0\EserBox\obj\Debug\net8.0-windows\App.g.cs
+E:\NTP\EserBox8.0\EserBox\obj\Debug\net8.0-windows\GeneratedInternalTypeHelper.g.cs
+E:\NTP\EserBox8.0\EserBox\obj\Debug\net8.0-windows\EserBox_MarkupCompile.cache
+E:\NTP\EserBox8.0\EserBox\obj\Debug\net8.0-windows\EserBox_MarkupCompile.lref
+E:\NTP\EserBox8.0\EserBox\obj\Debug\net8.0-windows\App.baml
+E:\NTP\EserBox8.0\EserBox\obj\Debug\net8.0-windows\MainWindow.baml
+E:\NTP\EserBox8.0\EserBox\obj\Debug\net8.0-windows\MVVM\View\DiscoveryView.baml
+E:\NTP\EserBox8.0\EserBox\obj\Debug\net8.0-windows\MVVM\View\HomeView.baml
+E:\NTP\EserBox8.0\EserBox\obj\Debug\net8.0-windows\EserBox.g.resources
+E:\NTP\EserBox8.0\EserBox\obj\Debug\net8.0-windows\EserBox.GeneratedMSBuildEditorConfig.editorconfig
+E:\NTP\EserBox8.0\EserBox\obj\Debug\net8.0-windows\EserBox.AssemblyInfoInputs.cache
+E:\NTP\EserBox8.0\EserBox\obj\Debug\net8.0-windows\EserBox.AssemblyInfo.cs
+E:\NTP\EserBox8.0\EserBox\obj\Debug\net8.0-windows\EserBox.csproj.CoreCompileInputs.cache
+E:\NTP\EserBox8.0\EserBox\obj\Debug\net8.0-windows\EserBox.dll
+E:\NTP\EserBox8.0\EserBox\obj\Debug\net8.0-windows\refint\EserBox.dll
+E:\NTP\EserBox8.0\EserBox\obj\Debug\net8.0-windows\EserBox.pdb
+E:\NTP\EserBox8.0\EserBox\obj\Debug\net8.0-windows\EserBox.genruntimeconfig.cache
+E:\NTP\EserBox8.0\EserBox\obj\Debug\net8.0-windows\ref\EserBox.dll
+C:\Users\Furkan Kızıldaş\Desktop\Codes\EserBox8.0\EserBox\bin\Debug\net8.0-windows\EserBox.exe
+C:\Users\Furkan Kızıldaş\Desktop\Codes\EserBox8.0\EserBox\bin\Debug\net8.0-windows\EserBox.deps.json
+C:\Users\Furkan Kızıldaş\Desktop\Codes\EserBox8.0\EserBox\bin\Debug\net8.0-windows\EserBox.runtimeconfig.json
+C:\Users\Furkan Kızıldaş\Desktop\Codes\EserBox8.0\EserBox\bin\Debug\net8.0-windows\EserBox.dll
+C:\Users\Furkan Kızıldaş\Desktop\Codes\EserBox8.0\EserBox\bin\Debug\net8.0-windows\EserBox.pdb
+C:\Users\Furkan Kızıldaş\Desktop\Codes\EserBox8.0\EserBox\obj\Debug\net8.0-windows\Theme\MenuButtonTheme.baml
+C:\Users\Furkan Kızıldaş\Desktop\Codes\EserBox8.0\EserBox\obj\Debug\net8.0-windows\Theme\TextBoxTheme.baml
+C:\Users\Furkan Kızıldaş\Desktop\Codes\EserBox8.0\EserBox\obj\Debug\net8.0-windows\MainWindow.g.cs
+C:\Users\Furkan Kızıldaş\Desktop\Codes\EserBox8.0\EserBox\obj\Debug\net8.0-windows\MVVM\View\DiscoveryView.g.cs
+C:\Users\Furkan Kızıldaş\Desktop\Codes\EserBox8.0\EserBox\obj\Debug\net8.0-windows\MVVM\View\HomeView.g.cs
+C:\Users\Furkan Kızıldaş\Desktop\Codes\EserBox8.0\EserBox\obj\Debug\net8.0-windows\App.g.cs
+C:\Users\Furkan Kızıldaş\Desktop\Codes\EserBox8.0\EserBox\obj\Debug\net8.0-windows\GeneratedInternalTypeHelper.g.cs
+C:\Users\Furkan Kızıldaş\Desktop\Codes\EserBox8.0\EserBox\obj\Debug\net8.0-windows\EserBox_MarkupCompile.cache
+C:\Users\Furkan Kızıldaş\Desktop\Codes\EserBox8.0\EserBox\obj\Debug\net8.0-windows\EserBox_MarkupCompile.lref
+C:\Users\Furkan Kızıldaş\Desktop\Codes\EserBox8.0\EserBox\obj\Debug\net8.0-windows\App.baml
+C:\Users\Furkan Kızıldaş\Desktop\Codes\EserBox8.0\EserBox\obj\Debug\net8.0-windows\MainWindow.baml
+C:\Users\Furkan Kızıldaş\Desktop\Codes\EserBox8.0\EserBox\obj\Debug\net8.0-windows\MVVM\View\DiscoveryView.baml
+C:\Users\Furkan Kızıldaş\Desktop\Codes\EserBox8.0\EserBox\obj\Debug\net8.0-windows\MVVM\View\HomeView.baml
+C:\Users\Furkan Kızıldaş\Desktop\Codes\EserBox8.0\EserBox\obj\Debug\net8.0-windows\EserBox.g.resources
+C:\Users\Furkan Kızıldaş\Desktop\Codes\EserBox8.0\EserBox\obj\Debug\net8.0-windows\EserBox.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Furkan Kızıldaş\Desktop\Codes\EserBox8.0\EserBox\obj\Debug\net8.0-windows\EserBox.AssemblyInfoInputs.cache
+C:\Users\Furkan Kızıldaş\Desktop\Codes\EserBox8.0\EserBox\obj\Debug\net8.0-windows\EserBox.AssemblyInfo.cs
+C:\Users\Furkan Kızıldaş\Desktop\Codes\EserBox8.0\EserBox\obj\Debug\net8.0-windows\EserBox.csproj.CoreCompileInputs.cache
+C:\Users\Furkan Kızıldaş\Desktop\Codes\EserBox8.0\EserBox\obj\Debug\net8.0-windows\EserBox.dll
+C:\Users\Furkan Kızıldaş\Desktop\Codes\EserBox8.0\EserBox\obj\Debug\net8.0-windows\refint\EserBox.dll
+C:\Users\Furkan Kızıldaş\Desktop\Codes\EserBox8.0\EserBox\obj\Debug\net8.0-windows\EserBox.pdb
+C:\Users\Furkan Kızıldaş\Desktop\Codes\EserBox8.0\EserBox\obj\Debug\net8.0-windows\EserBox.genruntimeconfig.cache
+C:\Users\Furkan Kızıldaş\Desktop\Codes\EserBox8.0\EserBox\obj\Debug\net8.0-windows\ref\EserBox.dll

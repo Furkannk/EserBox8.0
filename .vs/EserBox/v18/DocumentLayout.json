@@ -1,0 +1,56 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Furkan K\u0131z\u0131lda\u015F\\Desktop\\Codes\\EserBox8.0\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{BF8012AF-7705-43B6-BF7A-438C8D3AD3D5}|EserBox\\EserBox.csproj|c:\\users\\furkan k\u0131z\u0131lda\u015F\\desktop\\codes\\eserbox8.0\\eserbox\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{BF8012AF-7705-43B6-BF7A-438C8D3AD3D5}|EserBox\\EserBox.csproj|solutionrelative:eserbox\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BF8012AF-7705-43B6-BF7A-438C8D3AD3D5}|EserBox\\EserBox.csproj|c:\\users\\furkan k\u0131z\u0131lda\u015F\\desktop\\codes\\eserbox8.0\\eserbox\\theme\\textboxtheme.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{BF8012AF-7705-43B6-BF7A-438C8D3AD3D5}|EserBox\\EserBox.csproj|solutionrelative:eserbox\\theme\\textboxtheme.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "MainWindow.xaml",
+              "DocumentMoniker": "C:\\Users\\Furkan K\u0131z\u0131lda\u015F\\Desktop\\Codes\\EserBox8.0\\EserBox\\MainWindow.xaml",
+              "RelativeDocumentMoniker": "EserBox\\MainWindow.xaml",
+              "ToolTip": "C:\\Users\\Furkan K\u0131z\u0131lda\u015F\\Desktop\\Codes\\EserBox8.0\\EserBox\\MainWindow.xaml",
+              "RelativeToolTip": "EserBox\\MainWindow.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-02-19T20:46:30.488Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "TextBoxTheme.xaml",
+              "DocumentMoniker": "C:\\Users\\Furkan K\u0131z\u0131lda\u015F\\Desktop\\Codes\\EserBox8.0\\EserBox\\Theme\\TextBoxTheme.xaml",
+              "RelativeDocumentMoniker": "EserBox\\Theme\\TextBoxTheme.xaml",
+              "ToolTip": "C:\\Users\\Furkan K\u0131z\u0131lda\u015F\\Desktop\\Codes\\EserBox8.0\\EserBox\\Theme\\TextBoxTheme.xaml",
+              "RelativeToolTip": "EserBox\\Theme\\TextBoxTheme.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-02-19T21:15:25.228Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
